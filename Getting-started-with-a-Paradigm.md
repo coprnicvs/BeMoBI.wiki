@@ -6,6 +6,4 @@
 
 2. When the scene has been loaded you will be able to change, test or configure your paradigm.
 
-**Currently only working for 'SearchAndFind'**
-
-3. To compile your paradigm use the Option BeMoBI->_Compile SearchAndFind_
+3. To compile your paradigm use the Option BeMoBI->_Compile SearchAndFind_ **Currently only working for 'SearchAndFind'**
