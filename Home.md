@@ -1,2 +1,2 @@
-Welcome to the BeMoBI wiki!
+Welcome to the BeMoBI project wiki!
 
