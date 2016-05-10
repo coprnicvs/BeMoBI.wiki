@@ -1,6 +1,6 @@
 # Using Unity3D as a visual Editor for virtual Worlds
 
-You need to know about:
+You need to know about (all Unity3D Manuals):
 * [Basic Workflows](http://docs.unity3d.com/Manual/UnityOverview.html)
 * [Scenes](http://docs.unity3d.com/Manual/CreatingScenes.html)
 * [Prefabs](http://docs.unity3d.com/Manual/Prefabs.html)
