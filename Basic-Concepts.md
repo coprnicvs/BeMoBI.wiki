@@ -6,7 +6,8 @@ The Subject prefab consists basically of a CharacterController to get connected 
 
 The paradigm logic uses the Collider of the subject to get messages when it passes virtual areas (other colliders).
 
-# Paradigm Implementation
+# Paradigm (Experiment) Implementation
+See the [Paradigm Controller](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ParadigmController.cs) as an example of how a paradigm get's managed on differend abstraction layers.
 
 ## Conditions
 
