@@ -11,3 +11,6 @@ Due to the personal reference of the initial developer the prototype of the fram
 
 You know how to program but don`t know C# and/or object oriented programming. Try reading this set of articles:
 [C# Lecture Notes](http://www.codeproject.com/Articles/1094079/An-advanced-introduction-to-Csharp-Lecture-Notes-P)
+
+# Reading recommendations
+* Highly recommended for advanced coding topics like generating meshes or writing shaders [Catlike Coding Tutorials](http://catlikecoding.com/unity/tutorials/)
