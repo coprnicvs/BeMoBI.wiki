@@ -9,15 +9,14 @@ You will mess things up for other users of the prefab if you change it (even you
 # Using Namespaces for your scripts!
 
 Likely, it will happen that you write your trail implementations as MonoBehaviors with the Names "Training", Experiment" etc. and another Researcher will also write scripts with such names. The project will not compile if you have scripts with the same names. Avoid name collisions by using dedicated namespaces like e.g.:
-`
-namespace Assets.YourParadigmName.Trials
-{
-   public class Training : MonoBehavior {
-   ....
-   }
-}
 
-` 
+    namespace Assets.YourParadigmName.Trials
+    {
+       public class Training : MonoBehavior {
+       ....
+       }
+    }
+
 
 # Working with Framework components and third party libraries
 
