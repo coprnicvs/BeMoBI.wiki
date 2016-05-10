@@ -21,4 +21,5 @@ Likely, it will happen that you write your trail implementations as MonoBehavior
 # Working with Framework components and third party libraries
 
 **DOGMA:** do not change scripts from third party libraries!
+
 If you want to modify a script coming from a other package, you should consider to either (1) inherit your script from the original one or (2) make a copy of it into your own __Scripts__ subfolder and put your own namespace on it! 
