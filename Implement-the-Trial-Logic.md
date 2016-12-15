@@ -45,4 +45,4 @@ The Experiment overrides also [SetReady](https://github.com/xfleckx/BeMoBI/blob/
 
 Implementing an alternative trial behavior could be done by deriving a [new Trial class from Trial class like it was done with the Experiment Trial](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/Experiment.cs#L8).
 Sure you need another GameObject for that new Trial Script. Furthermore, you need to add the new Trial Type [to the Configuration](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ParadigmModelFactory.cs#L58-L59) and [the ConditionController](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs#L223-L231).
-See also [[Configuring and Extending the Paradigm]] for more infos on how to change the properties of the paradigm.
+See also [[Configuring-and-Extending-the-Experiment| Configuring the Experiment]] for more infos on how to change the properties of the paradigm.
