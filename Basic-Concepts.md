@@ -22,7 +22,7 @@ the logic to create the specific procedure for the subject.
 Within this implementation the ConditionController is also [configuring the virtual Scene](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs#L145).
 Furthermore, it [selects and starts](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs#L179) the next trial.
 
-See [[Configuring-and-Extending-the-Experiment| the detailed description on how to change the configuration]].
+See [[the detailed description|Configuring-and-Extending-the-Experiment]]  on how to change the configuration.
 
 ## Trials
 Since the last section describes mainly for configuration and some basic operations. 
@@ -32,6 +32,7 @@ See the [[detailed description |Implement-the-Trial-Logic]] for more information
 # Subject Representations
 
 Currently the subject is represented through a [SubjectController](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/Scripts/VRSubjectController.cs)script and [several Controller implementations](https://github.com/xfleckx/BeMoBI/tree/master/Assets/Scripts/Controls) for manipulating Body and Head movement. It uses basically a CharacterController-Component to get connected to Unitys physic layer.
+
 _This was actually not a good idea and should be changed when the experiment will receive a major update. A better approach would be the use of different Subject prefabs which could be implemented in several ways except one common interface.
 The SubjectController component should be the thing the rest of the experiment could talk to._
 
