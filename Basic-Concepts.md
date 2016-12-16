@@ -8,7 +8,12 @@ Take a look at the code it should speak for it self and it is intended to be an 
 Often a componten called GameController gets involved in controlling an application build in Unity.
 When implementing an Experiment I thought I should call the thing which runs the logic for the experiment:
 [Paradigm Controller](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ParadigmController.cs) implemented as a component (MonoBehavior) it is hosted by a
-GameObject within the scene implementing the experiment.
+GameObject within the scene implementing the experiment. See the following image.
+
+![Showing the components of the experiment](img/experimentController.PNG)
+
+Choose the _Open Control Window_ to get access to a UI for controlling the experiment when it runs in the UnityEditor. 
+Use the _Open Configuration Window_ to configure the current loaded configuration or to create a new one. See [[the detailed description|Configuring-and-Extending-the-Experiment]] for further details.
 
 ## Conditions
 All Conditions are represented and controlled by a [ConditionController](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs).
