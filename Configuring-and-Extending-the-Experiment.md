@@ -5,7 +5,10 @@ the following image shows the user interface for changing the configuration.
 
 ![Showing the components of the experiment](img/ConditionConfiguration.PNG)
 
+**You have to click the Apply Settings to Condition '<Name>' Button** 
+
 The configuration gets saved as an Asset. See this [example](https://github.com/xfleckx/BeMoBI/blob/master/Assets/SearchAndFind_Config.json).
+
 
 # Extending the configuration
 
