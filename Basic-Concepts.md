@@ -22,6 +22,8 @@ the logic to create the specific procedure for the subject.
 Within this implementation the ConditionController is also [configuring the virtual Scene](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs#L145).
 Furthermore, it [selects and starts](https://github.com/xfleckx/BeMoBI/blob/master/Assets/Paradigms/SearchAndFind/ConditionController.cs#L179) the next trial.
 
+See [[Configuring-and-Extending-the-Experiment| the detailed description on how to change the configuration]].
+
 ## Trials
 Since the last section describes mainly for configuration and some basic operations. 
 The actual logic of the experiment is controlled by the Trial implementation.
